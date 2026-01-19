@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Filme &amp; Favorite</string>
+    <string name="title_login">Autentificare</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Parolă</string>
+    <string name="action_login">Autentificare</string>
+    <string name="action_register">Creează cont</string>
+    <string name="auth_required">Autentifică-te pentru a vedea filmele și favoritele.</string>
+    <string name="error_auth_fields">Completează emailul și parola.</string>
+    <string name="error_auth_failed">Autentificare eșuată. Verifică datele.</string>
+    <string name="error_auth_register">Crearea contului a eșuat.</string>
+    <string name="error_offline">Este nevoie de conexiune la internet.</string>
+    <string name="error_fetch_movies">Nu am putut încărca filmele.</string>
+    <string name="error_auth_required">Autentifică-te pentru favorite.</string>
+    <string name="hint_search">Caută filme</string>
+    <string name="label_release_date">Data lansării: %1$s</string>
+    <string name="label_rating">Rating: %1$.1f</string>
+    <string name="desc_poster">Poster film</string>
+    <string name="desc_favorite">Marchează ca favorit</string>
+    <string name="nav_all">Toate filmele</string>
+    <string name="nav_favorites">Favorite</string>
+    <string name="action_logout">Delogare</string>
+</resources>

@@ -1,0 +1,1 @@
+// Legacy Java activity removed. Kotlin MainActivity is used instead.
